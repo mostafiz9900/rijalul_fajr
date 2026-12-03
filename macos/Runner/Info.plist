@@ -26,6 +26,10 @@
 	<string>$(PRODUCT_COPYRIGHT)</string>
 	<key>NSMainNibFile</key>
 	<string>MainMenu</string>
+	<key>NSLocationUsageDescription</key>
+	<string>Rijalul Fajr needs your location to calculate Fajr prayer times and pin your local mosque.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Rijalul Fajr needs your location to calculate Fajr prayer times and pin your local mosque.</string>
 	<key>NSPrincipalClass</key>
 	<string>NSApplication</string>
 </dict>

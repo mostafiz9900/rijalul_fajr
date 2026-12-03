@@ -26,6 +26,25 @@
 	<string>$(FLUTTER_BUILD_NUMBER)</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Rijalul Fajr needs your location to calculate accurate Fajr prayer times, pin your local mosque, and verify your 100 m mosque check-in.</string>
+	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+	<string>Rijalul Fajr uses your location to calculate Fajr prayer times and verify mosque check-ins.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Rijalul Fajr needs microphone access for community Fajr wake-up audio calls.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Rijalul Fajr requires camera permission metadata for ZegoCloud call services.</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeRole</key>
+			<string>Editor</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>io.supabase.rijalulfajr</string>
+			</array>
+		</dict>
+	</array>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>

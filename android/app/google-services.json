@@ -1,0 +1,359 @@
+{
+  "project_info": {
+    "project_number": "728817946385",
+    "firebase_url": "https://phone-verification-12ab5.firebaseio.com",
+    "project_id": "phone-verification-12ab5",
+    "storage_bucket": "phone-verification-12ab5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728817946385:android:4e78a527dc47335e10c6b0",
+        "android_client_info": {
+          "package_name": "com.bdtask.sebaghardoctor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "728817946385-6ngu9obedif0idbt19qv34dbng8gndrb.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghardoctor",
+            "certificate_hash": "ad6c896b21143af13c8bb97bfd501b7f286aff0f"
+          }
+        },
+        {
+          "client_id": "728817946385-6uraus7ebqva3futs85jtc8l0fl7tgjt.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghardoctor",
+            "certificate_hash": "26c0d87138b655c06761fa4c2560e7bd180629ff"
+          }
+        },
+        {
+          "client_id": "728817946385-m5j2rm3bkql8jjt0ohko7b82f90c54ga.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghardoctor",
+            "certificate_hash": "15e8a50a649e495eaed6fe16af6323cbcf1ec385"
+          }
+        },
+        {
+          "client_id": "728817946385-tnshe3sn8a6fu63rmtanmqlasu5qgn22.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghardoctor",
+            "certificate_hash": "0de320ea87e4c7a86ef6454676893b9a826186f2"
+          }
+        },
+        {
+          "client_id": "728817946385-v5b7jg72g1cdqq8rrlup8c4l4dqbc44a.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghardoctor",
+            "certificate_hash": "bec8bcd3d17910f51bf77a18ea27b332d35e8a5e"
+          }
+        },
+        {
+          "client_id": "728817946385-avmfbshjgq3el2vj2v1iioela76k331r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAqUaVpDuQqD-DYr_5pgh3QgMSSU1MYU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "728817946385-avmfbshjgq3el2vj2v1iioela76k331r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "728817946385-l0cfgnn7240dmtu7tqvd9k5fev1snahk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.bdtask.sebaghardoctor"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728817946385:android:fca5b389df62342f",
+        "android_client_info": {
+          "package_name": "com.bdtask.sebaghor"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "728817946385-02och882m96bitvqorq55h8fq6o5me72.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "ec097385db0fd777b8f302484f0618723b9d1a85"
+          }
+        },
+        {
+          "client_id": "728817946385-1dh9kvoi2khv5104legg6fn4b4594amj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "6b694633581ebeb74f550d71fe9b1f768193c366"
+          }
+        },
+        {
+          "client_id": "728817946385-2hsaprk79ihu37svj3uikotcrtgc0iju.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "261efdf0dc3663208fce461c64dda2af0544e00e"
+          }
+        },
+        {
+          "client_id": "728817946385-3tg9c1isr3ds0564c21bg29vvi43bblk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "15f9b3ac45a8963effdc190809f606f08a1e38ba"
+          }
+        },
+        {
+          "client_id": "728817946385-57gq78af0pdnuh5id5sl5hq0f6qog8u2.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "5f647d29c77b48eaf92d0886857b94d9f7af5ced"
+          }
+        },
+        {
+          "client_id": "728817946385-7e8bkal8f9h99bqb3fatlom6fh28aaa4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "4a1eb479efa108ce116e43ec1403491ede46d094"
+          }
+        },
+        {
+          "client_id": "728817946385-cpkpe439pma3deibm2pubm8sivrgih66.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "7f9ade1db102370e6022bad9dd38bc1a27150c1d"
+          }
+        },
+        {
+          "client_id": "728817946385-fo5n97f5uc992bb78pd95tehg0elc6ou.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "6fec7562a119b839bfdad79e8cbe9f9dbe94affb"
+          }
+        },
+        {
+          "client_id": "728817946385-k6lp4m6k7dq160a9ftdmdqtpm4jgui4e.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "db746d5c16db7d7ecb53f12562feab11af4ecaa9"
+          }
+        },
+        {
+          "client_id": "728817946385-karmgd8qli6ovi99nqr99qfg7m5fgt5c.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "ffdfa1e81413bb6f02eb90f0921464a57d79a8bb"
+          }
+        },
+        {
+          "client_id": "728817946385-lojma2v0r7qktdpiosvseollqdiak0eu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "772b358017a516e126c2b6d6abd8b9e829167d4d"
+          }
+        },
+        {
+          "client_id": "728817946385-n0p01qtdkmt76doh0rj3q1nau6q65rh5.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "64e6cd4100c6f22e81e577211b70bdac12bac646"
+          }
+        },
+        {
+          "client_id": "728817946385-n8cuhdhi97u3q3elger002eajrs9l64h.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "ebf437514e4e1a30b3703fd5c11867eba477d6c8"
+          }
+        },
+        {
+          "client_id": "728817946385-or9i95l903ob35drrfsuh0hr9vs7s4gv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "0de320ea87e4c7a86ef6454676893b9a826186f2"
+          }
+        },
+        {
+          "client_id": "728817946385-tm2akl4bpa5rrp0p1sr6m6ktjmfju01s.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghor",
+            "certificate_hash": "15e8a50a649e495eaed6fe16af6323cbcf1ec385"
+          }
+        },
+        {
+          "client_id": "728817946385-avmfbshjgq3el2vj2v1iioela76k331r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAqUaVpDuQqD-DYr_5pgh3QgMSSU1MYU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "728817946385-avmfbshjgq3el2vj2v1iioela76k331r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "728817946385-l0cfgnn7240dmtu7tqvd9k5fev1snahk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.bdtask.sebaghardoctor"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728817946385:android:c5baf8053a2a41fd10c6b0",
+        "android_client_info": {
+          "package_name": "com.bdtask.sebaghorAgent"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "728817946385-907h9noig9a0rh43tkgs1dufrv6ag5qg.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.bdtask.sebaghorAgent",
+            "certificate_hash": "64e6cd4100c6f22e81e577211b70bdac12bac646"
+          }
+        },
+        {
+          "client_id": "728817946385-avmfbshjgq3el2vj2v1iioela76k331r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAqUaVpDuQqD-DYr_5pgh3QgMSSU1MYU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "728817946385-avmfbshjgq3el2vj2v1iioela76k331r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "728817946385-l0cfgnn7240dmtu7tqvd9k5fev1snahk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.bdtask.sebaghardoctor"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728817946385:android:feb2f19fc6efcca210c6b0",
+        "android_client_info": {
+          "package_name": "com.example.rijalul_fajr"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "728817946385-avmfbshjgq3el2vj2v1iioela76k331r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAqUaVpDuQqD-DYr_5pgh3QgMSSU1MYU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "728817946385-avmfbshjgq3el2vj2v1iioela76k331r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "728817946385-l0cfgnn7240dmtu7tqvd9k5fev1snahk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.bdtask.sebaghardoctor"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:728817946385:android:fa980c974236145610c6b0",
+        "android_client_info": {
+          "package_name": "com.ricl"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "728817946385-avmfbshjgq3el2vj2v1iioela76k331r.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCAqUaVpDuQqD-DYr_5pgh3QgMSSU1MYU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "728817946385-avmfbshjgq3el2vj2v1iioela76k331r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "728817946385-l0cfgnn7240dmtu7tqvd9k5fev1snahk.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.bdtask.sebaghardoctor"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
